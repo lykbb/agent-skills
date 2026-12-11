@@ -15,6 +15,7 @@
 | 漫剧提示词 | 仍是提示词包占位；成片流水线见「漫剧动画」 | [漫剧提示词](漫剧提示词/README.md) |
 | 视频小工具 | 做视频的趣味小工具 Skill：玻璃药丸小世界（药丸里住像素世界的时间控件） | [视频小工具](视频小工具/README.md) |
 | 工具操作 | 得到大脑浏览器与云端临时视频转写 Skill | [得到大脑 Skill](skills/tools/getnote-browser/SKILL.md) |
+| 工具操作 | 示意图绘制 Skill：架构、流程、时序等图，输出 HTML/SVG/PNG | [Diagram Design](skills/tools/diagram-design/SKILL.md) |
 
 当前收录 4 套自包含流程包（社交内容产线、GEO 自动化、Yukun 产品开发工作流、漫剧动画），以及原有 4 套独立 Skill。漫剧提示词仍只放分类说明，不把尚未上传的提示词包写成已收录；成片流水线见漫剧动画。
 
