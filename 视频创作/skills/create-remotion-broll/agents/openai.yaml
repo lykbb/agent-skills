@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remotion B-roll 动效"
+  short_description: "为口播自动匹配分镜卡，按卡复刻或自由制作 Remotion 动效并验收"
+  default_prompt: "使用 $create-remotion-broll 根据这段口播和素材选取合适的分镜卡或自由设计，制作并验收可剪辑的动效。"

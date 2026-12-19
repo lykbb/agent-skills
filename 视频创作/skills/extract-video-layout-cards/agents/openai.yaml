@@ -1,0 +1,4 @@
+interface:
+  display_name: "拆视频成分镜卡"
+  short_description: "优先拆解 B-roll，整理版式、排法、动效和风格，生成可复用的分镜卡"
+  default_prompt: "使用 $extract-video-layout-cards 拆这条视频，优先收录 B-roll，先交版式总览供我选镜。"
